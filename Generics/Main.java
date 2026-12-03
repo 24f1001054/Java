@@ -1,7 +1,7 @@
 class Box<T>{
 	T value;
 
-	T setvalue(T value){
+	void setvalue(T value){
 		this.value = value;
 
 	}
@@ -21,8 +21,8 @@ public class Main{
 	 box1.setvalue("Shivam");
 	 box2.setvalue(100);
 
-	 
+
 	 System.out.println(box1.getvalue());
-	 System.out.println(box1.getvalue());
+	 System.out.println(box2.getvalue());
 	}
 }
