@@ -1,50 +1,28 @@
 class Box<T>{
 	T value;
 
-	void setvalue(T value){
+	T setvalue(T value){
 		this.value = value;
+
 	}
 
-	T getValue(){
+	T getvalue(){
 		return value;
 	}
 }
 
 
 
-
-class Student<D>{
-	D data;
-
-
-	Student(D data){
-		this.data  = data;
-	}
-	void display(){
-		System.out.println(data);
-	}
-}
-
-
-
-
 public class Main{
 	public static void main(String[] args){
+	 Box<String> box1 = new Box<>();
+	 Box<Integer> box2 = new Box<>();
 
-		Box<String> box = new Box<>();
-		box.setvalue("1");
-		String result = box.getValue();
-		System.out.println(result);
+	 box1.setvalue("Shivam");
+	 box2.setvalue(100);
 
-// --------------------------------------------------
-
-
-		Student<String> student1 = new Student<>("Shivam");
-
-		Student<Integer> student2 = new Student<>(101);
-
-		student1.display();
-		student2.display();
-
+	 
+	 System.out.println(box1.getvalue());
+	 System.out.println(box1.getvalue());
 	}
 }
